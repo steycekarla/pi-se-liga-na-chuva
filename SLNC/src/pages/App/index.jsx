@@ -1,5 +1,5 @@
+
 import { useEffect } from 'react'
-import { useNavigate } from 'react-router-dom'
 import PWABadge from '../../components/PWABadge/index.jsx'
 import './index.css'
 
@@ -8,11 +8,11 @@ export default function App() {
 
   useEffect(() => {
     const timer = setTimeout(() => {
-      navigate("/inicio", { replace: true });
+      window.location.href = "/BoasVindas";
     }, 3000);
 
     return () => clearTimeout(timer);
-  }, [navigate]);
+  }, []);
 
   return (
     <>
