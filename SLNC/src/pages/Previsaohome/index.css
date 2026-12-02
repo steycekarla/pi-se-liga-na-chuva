@@ -1,0 +1,413 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #101e40;
+    color: white;
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    padding-bottom: 48px;
+}
+
+
+/* HEADER DA PREVISÃO */
+
+.header-previsao {
+    width: 100%;
+    padding: 12px 15px 8px;
+
+    display: flex;
+    align-items: flex-start;
+
+    position: relative;
+}
+
+.voltar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 27px;
+
+    cursor: pointer;
+
+    margin-top: 17px;
+}
+
+.titulo-previsao {
+    position: absolute;
+
+    top: 30px;
+    left: 50%;
+
+    transform: translateX(-50%);
+
+    display: flex;
+    flex-direction: column;
+
+    align-items: center;
+
+    white-space: nowrap;
+}
+
+.titulo-previsao h1 {
+    font-size: 25px;
+    font-weight: bold;
+
+    line-height: 19px;
+}
+
+.local-previsao {
+    display: flex;
+    align-items: center;
+    gap: 2px;
+
+    margin-top: 10px;
+}
+
+.local-previsao svg {
+    color: #00aaff;
+    font-size: 18px;
+}
+
+.local-previsao p {
+    font-size: 18px;
+    color: #d3def0;
+}
+
+/* SELETOR DE PERÍODO */
+
+.periodo {
+    width: calc(100% - 34px);
+    height: 28px;
+
+    margin: 30px auto 0;
+
+    display: flex;
+
+    background-color: #0b2c5c;
+
+    border-radius: 7px;
+
+    overflow: hidden;
+}
+
+.periodo button {
+    flex: 1;
+
+    border: none;
+    outline: none;
+
+    background-color: transparent;
+
+    color: #aebfdd;
+
+    font-size: 15px;
+
+    cursor: pointer;
+}
+
+.periodo button.periodo-ativo {
+    background-color: #0757c5;
+
+    color: white;
+
+    border-radius: 7px;
+}
+
+/* RESUMO DO TEMPO */
+
+.resumo-tempo {
+    width: calc(100% - 30px);
+    max-width: 350px;
+    height: 251px;
+
+    margin: 10px auto 0;
+    padding: 15px 16px;
+
+    border-radius: 10px;
+
+    background: linear-gradient(
+        135deg,
+        #214f94,
+        #12366f
+    );
+}
+
+
+/* DATA */
+
+.resumo-tempo .data {
+    font-size: 15px;
+    color: #d3def0;
+
+    margin: 0;
+}
+
+
+/* PARTE PRINCIPAL */
+
+.principal-tempo {
+    display: flex;
+
+    justify-content: space-between;
+    align-items: center;
+
+    width: 100%;
+
+    margin-top: 12px;
+}
+
+
+/* TEMPERATURA */
+
+.temperatura-principal {
+    display: flex;
+    align-items: center;
+}
+
+.temperatura-principal > strong {
+    font-size: 80px;
+    font-weight: 400;
+
+    line-height: 70px;
+}
+
+
+/* NUVEM + CHUVA */
+
+.clima-principal {
+    width: 155px;
+
+    display: flex;
+    flex-direction: column;
+
+    align-items: center;
+
+    margin-top: 0;
+}
+
+.nuvem-previsao {
+    font-size: 100px;
+
+    color: #dce7f2;
+}
+
+.chuva {
+    width: 100%;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    gap: 12px;
+
+    margin-top: 4px;
+}
+
+.chuva span {
+    font-size: 12px;
+
+    color: #ffffff;
+
+    white-space: nowrap;
+}
+
+
+/* INFORMAÇÕES INFERIORES */
+
+.informacoes {
+    width: 100%;
+
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    margin-top: 28px;
+
+    padding-top: 11px;
+
+    border-top: 1px solid rgba(255, 255, 255, 0.25);
+}
+
+.info {
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    text-align: center;
+
+    gap: 5px;
+}
+
+.info span {
+    font-size: 12px;
+
+    color: #d3def0;
+}
+
+.info strong {
+    font-size: 12px;
+
+    color: white;
+}
+
+.info .uv-baixo {
+    color: #03CA03;
+}
+
+/* PREVISÃO DOS PRÓXIMOS DIAS */
+
+.previsao-dias {
+    width: calc(100% - 30px);
+    max-width: 350px;
+
+    margin: 30px auto 0;
+}
+
+.titulo-dias {
+    font-size: 16px;
+    font-weight: bold;
+
+    color: white;
+
+    margin-bottom: 20px;
+}
+
+
+/* CADA DIA */
+
+.dia-previsao {
+    width: 100%;
+    height: 57px;
+
+    display: flex;
+    align-items: center;
+
+    padding: 5px 10px;
+
+    margin-bottom: 7px;
+
+    border-radius: 7px;
+
+    background: linear-gradient(
+        135deg,
+        #214f94,
+        #163b75
+    );
+}
+
+
+/* DIA + DATA */
+
+.dia-info {
+    width: 42%;
+
+    display: flex;
+    flex-direction: column;
+
+    justify-content: center;
+}
+
+.dia-info strong {
+    font-size: 15px;
+
+    color: white;
+}
+
+.dia-info small {
+    font-size: 14px;
+
+    margin-top: 5px;
+
+    color: #aebfdd;
+}
+
+
+/* ÍCONE */
+
+.icone-dia {
+    width: 18%;
+
+    font-size: 27px;
+
+    color: #dce7f2;
+}
+
+
+/* TEMPERATURAS */
+
+.temperaturas-dia {
+    width: 40%;
+
+    display: flex;
+
+    justify-content: flex-end;
+    align-items: center;
+
+    gap: 10px;
+}
+
+.temperaturas-dia strong {
+    font-size: 21px;
+
+    color: white;
+}
+
+.temperaturas-dia span {
+    font-size: 20px;
+
+    color: #aebfdd;
+}
+
+/* MENU INFERIOR */
+
+.menu-inferior {
+    position: fixed;
+
+    bottom: 0;
+    left: 0;
+
+    width: 100%;
+    height: 75px;
+
+    background-color: #101e40;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+
+    z-index: 10;
+}
+
+.menu-inferior div {
+    width: 20%;
+    height: 100%;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    color: #aebfdd;
+
+    cursor: pointer;
+}
+
+.menu-inferior svg {
+    font-size: 40px;
+    margin-bottom: 2px;
+}
+
+.menu-inferior span {
+    font-size: 15px;
+}
+
+.menu-inferior .menu-ativo {
+    color: #ffd21c;
+}

@@ -234,7 +234,7 @@ export default function Home({ user }) {
                     <p>Início</p>
                 </div>
 
-                <div className="nav-item" onClick={() => navigate("/previsao")}>
+                <div className="nav-item" onClick={() => navigate("/previsaohome")}>
                     <span>◉</span>
                     <p>Previsão</p>
                 </div>
