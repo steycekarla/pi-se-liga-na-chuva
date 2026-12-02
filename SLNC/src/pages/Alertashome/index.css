@@ -1,0 +1,197 @@
+
+/* CONFIGURAÇÕES GERAIS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #101e40;
+    color: white;
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    padding-bottom: 48px;
+}
+
+
+/* HEADER */
+
+.header-alertas {
+    width: 100%;
+    padding: 35px 15px 20px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    position: relative;
+}
+
+.voltar {
+    position: absolute;
+    left: 27px;
+
+    font-size: 24px;
+    color: white;
+    cursor: pointer;
+}
+
+.header-alertas h2 {
+    font-size: 25px;
+    font-weight: bold;
+    color: white;
+}
+
+
+/* CATEGORIAS DE ALERTAS */
+
+.categorias-alertas {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 6px;
+
+    margin: 5px 18px 15px;
+}
+
+.categoria {
+    flex: 1;
+    height: 32px;
+
+    border: none;
+    border-radius: 7px;
+
+    background-color: #214f94;
+
+    color: white;
+    font-size: 13px;
+    font-family: Arial, sans-serif;
+
+    cursor: pointer;
+}
+
+.categoria.ativa {
+    background-color: #ffd21c;
+    color: #17233c;
+    font-weight: bold;
+}
+
+
+
+/* LISTA DE ALERTAS */
+
+.lista-alertas {
+    margin: 0 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.card-alerta {
+    width: 100%;
+    min-height: 125px;
+    border-radius: 10px;
+    overflow: hidden;
+
+    background-color: #163b75;
+}
+
+.alerta-topo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    padding: 15px;
+
+    color: #17233c;
+    min-height: 48px;
+}
+
+.alerta-topo svg {
+    font-size: 25px;
+}
+
+.alerta-topo strong {
+    font-size: 15px;
+}
+
+.amarelo {
+    background-color: #ffd21c;
+}
+
+.alerta-conteudo {
+    padding: 15px;
+    min-height: 77px;
+}
+
+.alerta-conteudo p {
+    font-size: 14px;
+    line-height: 20px;
+}
+
+.alerta-conteudo small {
+    display: block;
+    margin-top: 14px;
+
+    font-size: 11px;
+    color: #aebfdd;
+}
+
+
+
+/* ALERTA DE ALAGAMENTO */
+
+.card-amarelo {
+    background-color: #163b75;
+}
+
+.card-amarelo .alerta-topo {
+    background-color: red;
+    color: white;
+}
+
+.card-amarelo .alerta-conteudo {
+    background-color: #163b75;
+    color: white;
+}
+
+.card-amarelo .alerta-conteudo small {
+    color: #d4def0;
+    font-size: 11px;
+}
+
+.card-amarelo .alerta-conteudo p {
+    color: white;
+    margin-top: 12px;
+    margin-bottom: 18px;
+}
+
+
+/* ALERTA DE ENCHENTE */
+
+.card-laranja {
+    background-color: #163b75;
+}
+
+.card-laranja .alerta-topo {
+    background-color: #ff7900;
+    color: white;
+}
+
+.card-laranja .alerta-conteudo {
+    background-color: #163b75;
+    color: white;
+}
+
+.card-laranja .alerta-conteudo small {
+    color: #d4def0;
+    font-size: 11px;
+}
+
+.card-laranja .alerta-conteudo p {
+    color: white;
+    margin-top: 12px;
+    margin-bottom: 18px;
+}

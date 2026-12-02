@@ -7,6 +7,7 @@ import Inicio from '../pages/Inicio/index.jsx';
 import Login from '../pages/Login/index.jsx';
 import Previsao from '../pages/Previsao/index.jsx';
 import Previsaohome from '../pages/Previsaohome/index.jsx';
+import Alertashome from '../pages/Alertashome/index.jsx';
 
 export default function AppRoutes(){
     return (
@@ -24,6 +25,7 @@ export default function AppRoutes(){
                     <Route path='/riscos' element={<Previsao initialSlide={1}/>}/>
                     <Route path='*' element={<Navigate to="/" replace/>}/>
                     <Route path='/previsaohome' element={<Previsaohome/>}/>
+                    <Route path='/alertashome' element={<Alertashome/>}/>
                 </Routes>
             </Router>
         </>

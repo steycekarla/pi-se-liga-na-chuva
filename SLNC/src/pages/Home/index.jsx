@@ -244,7 +244,7 @@ export default function Home({ user }) {
                     <p>Mapa</p>
                 </div>
 
-                <div className="nav-item" onClick={() => navigate("/riscos")}>
+                <div className="nav-item" onClick={() => navigate("/alertashome")}>
                     <span>♢</span>
                     <p>Alertas</p>
                 </div>

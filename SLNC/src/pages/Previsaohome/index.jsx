@@ -282,17 +282,17 @@ export default function Previsaohome() {
         <span>Previsão</span>
     </div>
 
-    <div>
+    <div onClick={() => navigate("/inicio")}>
         <MdMap />
         <span>Mapa</span>
     </div>
 
-    <div>
+    <div onClick={() => navigate("/alertashome")}>
         <MdNotifications />
         <span>Alertas</span>
     </div>
 
-    <div>
+    <div onClick={() => navigate("/previsaohome")}>
         <MdPerson />
         <span>Perfil</span>
     </div>
