@@ -10,6 +10,7 @@ import {
 
 import { useEffect, useState } from "react";
 import { useNavigate } from "react-router-dom";
+import NavBar from "../../components/NavBar";
 import "./index.css";
 
 export default function Home({ user }) {
@@ -225,36 +226,7 @@ export default function Home({ user }) {
             </section>
 
 
-            {/* NAVBAR */}
-
-            <nav className="navbar">
-
-                <div className="nav-item active" onClick={() => navigate("/home")}>
-                    <span>⌂</span>
-                    <p>Início</p>
-                </div>
-
-                <div className="nav-item" onClick={() => navigate("/previsaohome")}>
-                    <span>◉</span>
-                    <p>Previsão</p>
-                </div>
-
-                <div className="nav-item" onClick={() => navigate("/localizacao")}>
-                    <span>▣</span>
-                    <p>Mapa</p>
-                </div>
-
-                <div className="nav-item" onClick={() => navigate("/alertashome")}>
-                    <span>♢</span>
-                    <p>Alertas</p>
-                </div>
-
-                <div className="nav-item" onClick={() => navigate("/login")}>
-                    <span>●</span>
-                    <p>Perfil</p>
-                </div>
-
-            </nav>
+            <NavBar />
 
         </>
     );

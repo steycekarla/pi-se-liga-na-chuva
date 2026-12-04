@@ -11,13 +11,12 @@ import {
 
 import { useNavigate } from "react-router-dom";
 import "./index.css";
+import NavBar from "../../components/NavBar";
 
 export default function Alertashome() {
     const navigate = useNavigate();
 
     return (
-        <>
-      
         <>
 
             {/* HEADER */}
@@ -163,37 +162,8 @@ export default function Alertashome() {
             
             {/* NAVBAR */}
 
-            <nav className="menu-inferior">
+            <NavBar/>
 
-                <div onClick={() => navigate("/home")}>
-                    <MdHome />
-                    <span>Início</span>
-                </div>
-
-                <div onClick={() => navigate("/previsaohome")}>
-                    <MdCloud />
-                    <span>Previsão</span>
-                </div>
-
-                <div onClick={() => navigate("/localizacao")}>
-                    <MdMap />
-                    <span>Mapa</span>
-                </div>
-
-                <div className="menu-ativo" onClick={() => navigate("alertashome")}>
-                    <MdNotifications />
-                    <span>Alertas</span>
-                </div>
-
-                <div onClick={() => navigate("/login")}>
-                    <MdPerson />
-                    <span>Perfil</span>
-                </div>
-
-            </nav>
-
-
-        </>
 
         </>
     );

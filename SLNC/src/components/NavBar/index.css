@@ -1,0 +1,44 @@
+.navbar {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 48px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: #061630;
+    border-top: 1px solid #193762;
+    z-index: 100;
+}
+
+.nav-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border: 0;
+    padding: 0;
+    background: transparent;
+    font: inherit;
+    color: #7184a5;
+    cursor: pointer;
+}
+
+.nav-item svg {
+    font-size: 22px;
+}
+
+.nav-item p {
+    margin-top: 2px;
+    font-size: 10px;
+}
+
+.nav-item.active {
+    color: #ffd21c;
+}
+
+.nav-item:focus-visible {
+    outline: 2px solid #ffd21c;
+    outline-offset: -2px;
+}

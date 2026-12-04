@@ -1,14 +1,11 @@
 import {
     MdArrowBack,
     MdLocationPin,
-    MdCloud,
-    MdHome,
-    MdMap,
-    MdNotifications,
-    MdPerson
+    MdCloud
 } from "react-icons/md";
 
 import { useNavigate } from "react-router-dom";
+import NavBar from "../../components/NavBar";
 import "./index.css";
 
 export default function Previsaohome() {
@@ -268,37 +265,7 @@ export default function Previsaohome() {
 
 </section>
 
-{/* MENU INFERIOR */}
-
-<nav className="menu-inferior">
-
-    <div onClick={() => navigate("/home")}>
-        <MdHome />
-        <span>Início</span>
-    </div>
-
-    <div className="menu-ativo">
-        <MdCloud />
-        <span>Previsão</span>
-    </div>
-
-    <div onClick={() => navigate("/inicio")}>
-        <MdMap />
-        <span>Mapa</span>
-    </div>
-
-    <div onClick={() => navigate("/alertashome")}>
-        <MdNotifications />
-        <span>Alertas</span>
-    </div>
-
-    <div onClick={() => navigate("/previsaohome")}>
-        <MdPerson />
-        <span>Perfil</span>
-    </div>
-
-</nav>
-
+<NavBar />
 
         </>
     );
